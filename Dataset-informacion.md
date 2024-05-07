@@ -6,6 +6,21 @@ Description Dataset: [DESCRIPTION_obsgermany_climate_daily_kl_historical_en.pdf 
 
 Dataset clean  weather_data_munich__03379_19540601_20231231.txt
 
+<img width="458" alt="image" src="https://github.com/CGJUNGMANN/TFM/assets/169089371/1e7558df-11cd-4b53-9f90-5fc7f894c7bc">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Hourly station observations of 2 m air temperature and humidity for Germany,  ( cada hora)**
 Source: https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/ 
 Description Dataset: [DESCRIPTION_obsgermany_climate_hourly_air_temperature_en.pdf (dwd.de)](https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/DESCRIPTION_obsgermany_climate_hourly_air_temperature_en.pdf)
