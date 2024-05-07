@@ -9,6 +9,9 @@ Dataset clean  weather_data_munich__03379_19540601_20231231.txt
 <img width="458" alt="image" src="https://github.com/CGJUNGMANN/TFM/assets/169089371/1e7558df-11cd-4b53-9f90-5fc7f894c7bc">
 
 
+SCHEMA traducion columnas ES
+
+<img width="461" alt="image" src="https://github.com/CGJUNGMANN/TFM/assets/169089371/ef347795-0514-4ca8-9092-248b3de99ef3">
 
 
 
